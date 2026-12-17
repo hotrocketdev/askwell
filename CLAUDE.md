@@ -42,7 +42,7 @@ Your task (from `get_my_task`) lists the `project.md` sections it needs. Read th
 
 ## Reviews and your next task
 
-- Fix every valid Codex (or lead) comment on the same branch, per the risk label rules below. CodeRabbit is advisory only: you may fix real bugs it finds in the same single fix round, ignore nits, and it never blocks a merge or triggers an extra round.
+- Fix every valid Codex (or lead) comment on the same branch, per the risk label rules below.
 - Once your PR is open, the lead may give you your next task. Take it on a new branch from `main`.
 - When review comments arrive on an earlier PR, switch back to that branch, fix, push, and return. Don't call `set_my_status` for the earlier task: it would update your current one. HQ tracks the earlier PR by itself.
 - Never start a task that needs code from one of your open PRs. If nothing independent is ready, say so.
@@ -98,7 +98,6 @@ The `Risk label` workflow puts exactly one label on every PR from the files it c
 Rules for every PR:
 
 - **Codex is the single AI reviewer.** Do not run agent cross-reviews, reviewer agents, "second opinion" sessions or self-review rounds.
-- **CodeRabbit is advisory only.** You may read its comments and fix real bugs it finds in the same single fix round. It never blocks a merge and never triggers an extra round. Ignore its nits and style suggestions. It is not a required check. (`/workspace/automerge.sh` resolves CodeRabbit threads automatically before merging; if merging via a strict local script, reply "Advisory — ignored/deferred" and resolve them first.)
 - **Branches do not need to be up to date with the base.** Strict up-to-date is off, so do not run update-branch just to refresh a green PR. A merge commit of the base branch does not need a new Codex review; the merge script accepts the review on the last non-merge commit.
 
 ## Before you open a PR
